@@ -1,0 +1,6 @@
+# never let the browser download .env files
+<FilesMatch "^\.env">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+</FilesMatch>

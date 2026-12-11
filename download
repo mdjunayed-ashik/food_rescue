@@ -1,0 +1,16 @@
+# secrets and local settings
+.env
+.env.*
+!.env.example
+
+# logs, editor and system files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# dependencies / build output (not used by this project, listed for safety)
+node_modules/
+vendor/
+.vercel/

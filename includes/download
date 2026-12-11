@@ -1,0 +1,4 @@
+# the browser must never open files of this folder directly
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
